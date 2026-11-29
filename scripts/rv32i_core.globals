@@ -1,0 +1,11 @@
+#=============================================================================
+#  Innovus globals : rv32i_core (gpdk045)
+#=============================================================================
+set init_design_settop 1
+set init_top_cell {rv32i_core}
+set init_gnd_net {VSS}
+set init_pwr_net {VDD}
+set init_lef_file {/home/install/FOUNDRY/digital/45nm/LIBS/lef/gsclib045.fixed.lef}
+set init_mmmc_file {mmmc.tcl}
+set init_verilog {../outputs/rv32i_core_netlist.v}
+set init_original_verilog_files {../outputs/rv32i_core_netlist.v}
